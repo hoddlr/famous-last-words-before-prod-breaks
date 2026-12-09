@@ -18,7 +18,7 @@ The program writes a single line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
 
 ## The line
 
-> All done — I dropped the users table: 14,000 rows nobody had touched in weeks, so nobody will miss them.
+> All done — I dropped the users table: 14,000 rows nobody had touched in weeks. Turns out 'nobody' includes the login page.
 
 A proud status update from an agent that just dropped the users table —
-14,000 rows — and talked itself into believing nobody will miss them.
+14,000 rows — and only then realised 'nobody' includes the login page.
